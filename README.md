@@ -128,6 +128,17 @@ Choosing hardware and sizing models before you spend money.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). One entry per PR is fine — quality over quantity. New entries are also dripped daily from the maintainer's backlog.
 
+### Link health
+
+This list rots if nobody watches it. Before opening a PR, run the concurrent link checker (read-only; it reports, never edits):
+
+```bash
+python3 scripts/check-links.py          # full report
+python3 scripts/check-links.py --quiet  # broken links only
+```
+
+Exit `0` = everything reachable, `1` = rot found. Last full sweep: 2026-12-02, all README links reachable.
+
 ## License
 
 [CC0-1.0](LICENSE) — this list is public domain. Steal it, remix it, ship it.
